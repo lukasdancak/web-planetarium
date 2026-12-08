@@ -1,6 +1,12 @@
 # Client-provided files and feedback (do not publish or commit)
 /client/
 
+# Jekyll build artifacts
+/_site/
+/.jekyll-cache/
+/.sass-cache/
+/vendor/
+
 # OS / editor files
 .DS_Store
 Thumbs.db

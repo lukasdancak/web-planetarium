@@ -1,18 +1,20 @@
-# Web Planetarium
+# Prenosné planetárium
 
-Static website project intended for GitHub Pages.
+Static Jekyll site for the Prenosné planetárium website. The landing page has two links to dedicated service pages, and the shared footer is in `_includes/footer.html`.
 
-## Structure
+## Run locally
 
-- `index.html` - main page (to be created)
-- `css/` - stylesheets
-- `js/` - JavaScript
-- `assets/images/` - optimized, web-ready images
-- `client/` - client instructions, raw files, and feedback (Git ignored)
+Requires Ruby and Bundler:
 
-`client/` contains:
+```sh
+bundle install
+bundle exec jekyll serve
+```
 
-- `instructions/`
-- `raw-images/`
-- `raw-text/`
-- `feedback/`
+Open <http://127.0.0.1:4000>.
+
+## GitHub Pages
+
+Push to `main` to trigger `.github/workflows/pages.yml`. GitHub Actions builds the Jekyll source and deploys the generated site to GitHub Pages.
+
+The `client/` folder contains private source material and is Git-ignored and excluded from the generated site. Only optimized images used by the pages are in `assets/images/`.

@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="sk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0baeb7" />
+    <title>{{ page.title | default: site.title }}</title>
+    <meta name="description" content="{{ page.description | default: 'Prenosné planetárium a vesmírne zážitky priamo vo vašej škole, škôlke alebo na podujatí.' }}" />
+    <link rel="icon" type="image/svg+xml" href="{{ '/assets/images/favicon.svg' | relative_url }}" />
+    <link rel="stylesheet" href="{{ '/css/style.css' | relative_url }}" />
+  </head>
+  <body{% if page.footer == false %} class="is-landing"{% endif %}>
+    {{ content }}
+    {% if page.footer != false %}{% include footer.html %}{% endif %}
+  </body>
+</html>

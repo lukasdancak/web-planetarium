@@ -1,0 +1,9 @@
+title: Prenosné planetárium
+baseurl: ""
+url: ""
+markdown: kramdown
+exclude:
+  - client
+  - README.md
+  - Gemfile.lock
+  - Gemfile

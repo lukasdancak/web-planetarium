@@ -1,5 +1,6 @@
 ---
 layout: default
+footer: false
 title: Prenosné planetárium | Vesmír prichádza k vám
 ---
 
@@ -31,16 +32,6 @@ title: Prenosné planetárium | Vesmír prichádza k vám
           <span class="choice__arrow" aria-hidden="true">↗</span>
         </a>
       </nav>
-    </div>
-  </section>
-
-  <section class="contact-band" aria-label="Kontakt">
-    <div class="container contact-band__inner">
-      <div><p class="section-kicker">Máte otázku?</p><h2>Poďme sa porozprávať.</h2><p class="sample-note">Kontaktné údaje sú ukážkové.</p></div>
-      <div class="contact-band__actions">
-        <a class="button button--navy" href="mailto:info@example.com">Napíšte nám <span aria-hidden="true">↗</span></a>
-        <a class="text-link" href="tel:+421900000000">+421 900 000 000</a>
-      </div>
     </div>
   </section>
 </main>

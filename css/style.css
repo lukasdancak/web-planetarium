@@ -68,9 +68,10 @@ p { line-height: 1.65; }
 /* The same navigation is available on the landing and detail pages. */
 .landing-header, .site-header__inner { position: relative; z-index: 5; }
 .site-menu { position: relative; margin-left: auto; }
-.site-menu__toggle { display: flex; align-items: center; gap: .8rem; min-height: 48px; padding: .65rem 1rem; border: 1px solid rgba(255,255,255,.55); border-radius: 999px; color: var(--white); font-size: .9rem; font-weight: 700; cursor: pointer; list-style: none; transition: background-color .2s ease, color .2s ease; }
+.site-menu__toggle { display: flex; align-items: center; gap: .8rem; min-height: 48px; padding: .65rem 1rem; border: 1px solid rgba(255,255,255,.55); border-radius: 999px; background: transparent; color: var(--white); font-size: .9rem; font-weight: 700; cursor: pointer; list-style: none; transition: background-color .2s ease, border-color .2s ease, color .2s ease; }
 .site-menu__toggle::-webkit-details-marker { display: none; }
-.site-menu__toggle:hover, .site-menu[open] .site-menu__toggle { background: var(--white); color: var(--navy); }
+.site-menu__toggle:hover { border-color: var(--white); }
+.site-menu[open] .site-menu__toggle { background: var(--white); color: var(--navy); }
 .site-menu__toggle:focus-visible { outline: 3px solid #d83a87; outline-offset: 4px; }
 .site-menu__icon { display: grid; gap: 4px; width: 20px; }
 .site-menu__icon span { display: block; height: 2px; border-radius: 2px; background: currentColor; }

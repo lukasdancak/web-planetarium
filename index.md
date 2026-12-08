@@ -10,6 +10,7 @@ title: Prenosné planetárium | Vesmír prichádza k vám
       <header class="landing-header">
         <img class="landing-header__logo" src="{{ '/assets/images/logo.webp' | relative_url }}" alt="Prenosné planetárium" />
         <span class="landing-header__note">Zážitky pod hviezdami<br />priamo u vás</span>
+        {% include menu.html %}
       </header>
 
       <div class="landing-hero__copy">

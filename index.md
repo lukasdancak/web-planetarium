@@ -8,7 +8,9 @@ title: Prenosné planetárium | Vesmír prichádza k vám
   <section class="landing-hero" aria-labelledby="page-title">
     <div class="landing-hero__inner">
       <header class="landing-header">
-        <img class="landing-header__logo" src="{{ '/assets/images/logo.webp' | relative_url }}" alt="Prenosné planetárium" />
+        <a href="{{ '/' | relative_url }}" aria-label="Prenosné planetárium – úvod">
+          <img class="landing-header__logo" src="{{ '/assets/images/logo.webp' | relative_url }}" alt="" />
+        </a>
         <span class="landing-header__note">Zážitky pod hviezdami<br />priamo u vás</span>
         {% include menu.html %}
       </header>

@@ -10,6 +10,10 @@ title: Prenosné planetárium | Vesmír prichádza k vám
   <div class="hero__content">
     <header class="brand">
       <img class="brand__logo" src="{{ '/assets/images/logo.webp' | relative_url }}" alt="Prenosné planetárium" />
+      <div class="brand__contact">
+        <a class="brand__tel-btn" href="tel:+421900000000"><span class="brand__icon brand__icon--phone">☎</span> +421 900 000 000</a>
+        <a class="brand__mail-btn" href="mailto:info@example.com"><span class="brand__icon brand__icon--envelope">✉</span> info@example.com</a>
+      </div>
     </header>
 
     <div class="hero__copy">

@@ -117,6 +117,61 @@ button, a { font: inherit; }
   text-transform: uppercase;
 }
 
+.brand__contact {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand__tel-btn,
+.brand__mail-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  height: auto;
+  min-width: 110px;
+}
+
+.brand__tel-btn {
+  background: var(--navy);
+  color: var(--white);
+  border: 1px solid rgba(255, 255, 255, 0.32);
+}
+
+.brand__mail-btn {
+  background: var(--navy);
+  color: var(--white);
+  border: 1px solid rgba(255, 255, 255, 0.32);
+}
+
+.brand__icon--phone {
+  display: inline-block;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.brand__icon--envelope {
+  display: inline-block;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.brand__tel-btn:hover,
+.brand__mail-btn:hover {
+  background: rgba(240, 90, 164, 0.8);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(5, 26, 41, 0.3);
+}
+
+.brand__mail-btn:hover {
+  background: rgba(18, 190, 196, 0.8);
+}
+
 .hero__copy {
   grid-column: 1;
   grid-row: 2;

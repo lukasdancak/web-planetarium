@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fredoka:wght@500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@400;600;800&display=swap');
 
 :root {
   --navy: #112f46;
@@ -10,7 +10,7 @@
   --pink: #f05aa4;
   --ink-soft: #415a69;
   --space: clamp(4rem, 8vw, 7rem);
-  --display: "Fredoka", sans-serif;
+  --display: "Nunito", sans-serif;
   --body: "DM Sans", sans-serif;
 }
 
@@ -22,7 +22,7 @@ a { color: inherit; }
 a:focus-visible { outline: 3px solid #d83a87; outline-offset: 4px; }
 .container { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
 h1, h2, h3, p { margin-top: 0; }
-h1, h2, h3 { font-family: var(--display); font-weight: 600; }
+h1, h2, h3 { font-family: var(--display); font-weight: 800; }
 h1, h2 { overflow-wrap: anywhere; text-wrap: balance; }
 h1 { margin-bottom: 0; font-size: clamp(3rem, 6vw, 5.5rem); line-height: 1.02; letter-spacing: -.035em; }
 h1 em { color: #ffc0dc; font-style: normal; }
@@ -57,7 +57,7 @@ p { line-height: 1.65; }
 .choice--turquoise { background: #8be4dd; }
 .choice--pink { background: #ffb1d2; }
 .choice__number { grid-column: 1 / -1; margin-bottom: .65rem; font-size: .68rem; font-weight: 700; letter-spacing: .12em; }
-.choice__title { font-family: var(--display); font-size: clamp(1.6rem, 2.6vw, 2.2rem); font-weight: 600; line-height: 1.08; }
+.choice__title { font-family: var(--display); font-size: clamp(1.6rem, 2.6vw, 2.2rem); font-weight: 800; line-height: 1.08; }
 .choice__description { grid-column: 1; font-size: .9rem; line-height: 1.45; }
 .choice__arrow { grid-column: 2; grid-row: 2 / 4; display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid currentColor; border-radius: 50%; font-size: 1.35rem; }
 /* A real header keeps navigation visible and separate from the photograph. */

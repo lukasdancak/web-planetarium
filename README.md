@@ -1,6 +1,10 @@
 # Prenosné planetárium
 
-Static Jekyll site for the Prenosné planetárium website. The landing page has two links to dedicated service pages, and the shared footer is in `_includes/footer.html`.
+Static Jekyll site for the Prenosné planetárium website. The shared footer for service pages is in `_includes/footer.html`.
+
+## Homepage specification
+
+The homepage is a single hero section with exactly two buttons/links: one to Prenosné planetárium and one to Vesmírny areál. It has no additional sections or footer. The hero should fit within the viewport without scrolling on common screen sizes and orientations; compact layouts may hide supplementary copy, but the logo, headline and both links must remain visible and legible. Allow scrolling rather than clipping content at extreme sizes or when text is enlarged.
 
 ## Run locally
 

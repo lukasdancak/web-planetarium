@@ -6,7 +6,11 @@
     </a>
     <nav class="site-header__nav" aria-label="Hlavná navigácia">
       <a class="site-header__back" href="{{ '/' | relative_url }}">← Úvod</a>
+      {% if page.permalink == '/kontakt/' %}
       <a class="site-header__contact" href="mailto:info@example.com">Napíšte nám <span aria-hidden="true">↗</span></a>
+      {% else %}
+      <a class="site-header__contact" href="{{ '/kontakt/' | relative_url }}">Kontakt <span aria-hidden="true">↗</span></a>
+      {% endif %}
     </nav>
   </div>
 </header>

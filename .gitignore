@@ -1,0 +1,7 @@
+# Client-provided files and feedback (do not publish or commit)
+/client/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/

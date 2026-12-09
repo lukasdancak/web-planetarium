@@ -30,10 +30,10 @@ title: Vesmírny areál
     <div class="container">
       <div class="section-heading"><div><p class="section-kicker">Ako to funguje</p><h2 id="how-title">Spoločne vytvoríme váš vesmír</h2></div></div>
       <div class="steps-grid steps-grid--pink">
-        <article class="step"><span class="step__number">01</span><h3>Poviete nám svoje predstavy</h3><p>Poviete nám charakter podujatia, vek detí, počet účastníkov a priestor, ktorý máme k dispozícii.</p></article>
-        <article class="step"><span class="step__number">02</span><h3>Navrhneme program</h3><p>Všetky atrakcie alebo ich kombináciu pripravíme tak, aby najlepšie pasovali na vaše podujatie.</p></article>
-        <article class="step"><span class="step__number">03</span><h3>Pripravíme aktivity</h3><p>Zabezpečíme potrebné vybavenie a tvorivý priestor priamo na mieste konania.</p></article>
-        <article class="step"><span class="step__number">04</span><h3>Postaráme sa o realizáciu</h3><p>Malí aj väčší návštevníci dostanú pestrý priestor plný tvorenia, objavovania a zábavy.</p></article>
+        <article class="step"><h3>Poviete nám svoje predstavy</h3><p>Poviete nám charakter podujatia, vek detí, počet účastníkov a priestor, ktorý máme k dispozícii.</p></article>
+        <article class="step"><h3>Navrhneme program</h3><p>Všetky atrakcie alebo ich kombináciu pripravíme tak, aby najlepšie pasovali na vaše podujatie.</p></article>
+        <article class="step"><h3>Pripravíme aktivity</h3><p>Zabezpečíme potrebné vybavenie a tvorivý priestor priamo na mieste konania.</p></article>
+        <article class="step"><h3>Postaráme sa o realizáciu</h3><p>Malí aj väčší návštevníci dostanú pestrý priestor plný tvorenia, objavovania a zábavy.</p></article>
       </div>
     </div>
   </section>

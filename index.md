@@ -11,8 +11,12 @@ title: Prenosné planetárium | Vesmír prichádza k vám
         <a href="{{ '/' | relative_url }}" aria-label="Prenosné planetárium – úvod">
           <img class="landing-header__logo" src="{{ '/assets/images/logo.webp' | relative_url }}" alt="" />
         </a>
-        <span class="landing-header__note">Zážitky pod hviezdami<br />priamo u Vás</span>
-        {% include menu.html %}
+        <div class="landing-header__phones">
+          <a href="tel:+421907297024">0907 297 024</a>
+          <a href="tel:+421949759508">0949 759 508</a>
+          <a href="tel:+421940365326">0940 365 326</a>
+        </div>
+        <a class="landing-header__email" href="mailto:info@prenosneplanetarium.sk">info@prenosneplanetarium.sk</a>
       </header>
 
       <div class="landing-hero__copy">

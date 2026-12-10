@@ -1,0 +1,47 @@
+{
+  "ms": {
+    "Planéty pre najmenších": "/assets/images/programs/catalog-planets-young.webp",
+    "Príroda a zvieratká pre najmenších": "/assets/images/programs/catalog-nature.webp",
+    "Dinosaury": "/assets/images/programs/catalog-dinosaurs.webp",
+    "Prieskum planét s mimozemšťanom": "/assets/images/programs/catalog-planet-explorer.webp",
+    "Podmorský svet a kolobeh vody - Rozprávka o kvapkách": "/assets/images/programs/catalog-water-drops.webp",
+    "Kométy a polárne žiary": "/assets/images/programs/catalog-comets-aurora.webp",
+    "Mesačný špeciál": "/assets/images/programs/catalog-moon.webp",
+    "Hviezdy a čierne diery": "/assets/images/programs/catalog-stars-black-holes-young.webp",
+    "Planéty a exoplanéty": "/assets/images/programs/catalog-exoplanets.webp",
+    "Planéty a ročné obdobia": "/assets/images/programs/catalog-seasons.webp",
+    "Slnečná sústava s Ďalekohľadom a Vesmírnym Vajcom": "/assets/images/programs/catalog-solar-system-young.webp",
+    "Jarná obloha": "/assets/images/programs/catalog-spring.webp",
+    "Letná obloha": "/assets/images/programs/catalog-summer.webp",
+    "Jesenná obloha": "/assets/images/programs/catalog-autumn.webp",
+    "Zimná obloha": "/assets/images/programs/catalog-winter.webp",
+    "Vianočný program": "/assets/images/programs/catalog-christmas-young.webp"
+  },
+  "zs1": {
+    "Prieskum planét s mimozemšťanom": "/assets/images/programs/catalog-planet-explorer.webp",
+    "Podmorský svet a kolobeh vody": "/assets/images/programs/catalog-ocean-water-cycle.webp",
+    "Mesačný špeciál": "/assets/images/programs/catalog-moon.webp",
+    "Dobrodružstvo na Marse": "/assets/images/programs/catalog-mars.webp",
+    "Farby dúhy a svetlo": "/assets/images/programs/catalog-rainbow-light.webp",
+    "Planéty a exoplanéty": "/assets/images/programs/catalog-exoplanets.webp",
+    "Planéty a ročné obdobia": "/assets/images/programs/catalog-seasons.webp",
+    "Jarná obloha": "/assets/images/programs/catalog-spring.webp",
+    "Letná obloha": "/assets/images/programs/catalog-summer.webp",
+    "Jesenná obloha": "/assets/images/programs/catalog-autumn.webp",
+    "Zimná obloha": "/assets/images/programs/catalog-winter.webp",
+    "Vianočný program": "/assets/images/programs/catalog-christmas-older.webp",
+    "Dinosaury": "/assets/images/programs/catalog-dinosaurs.webp"
+  },
+  "zs2": {
+    "Slnko a hviezdy": "/assets/images/programs/catalog-sun-stars.webp",
+    "Hviezdy a čierne diery": "/assets/images/programs/catalog-stars-black-holes.webp",
+    "Čierne diery a polárne žiary": "/assets/images/programs/catalog-stars-black-holes.webp",
+    "Svetlo a tma": "/assets/images/programs/catalog-day-night.webp",
+    "Kométy a meteory": "/assets/images/programs/catalog-comets-meteors.webp",
+    "Dinosaury": "/assets/images/programs/catalog-dinosaurs.webp",
+    "Vznik a zánik vesmíru": "/assets/images/programs/catalog-universe.webp",
+    "Výskum vesmíru": "/assets/images/programs/catalog-exploration.webp",
+    "Ponor pod morskú hladinu a kolobeh vody": "/assets/images/programs/catalog-ocean-water-cycle.webp",
+    "Ochrana životného prostredia": "/assets/images/programs/catalog-environment.webp"
+  }
+}

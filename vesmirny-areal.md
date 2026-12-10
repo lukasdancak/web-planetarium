@@ -11,7 +11,7 @@ title: Vesmírny areál
       <p class="eyebrow">Vesmírny areál <span aria-hidden="true">✦</span></p>
       <h1>Vesmírny areál <em>na Vašom podujatí</em></h1>
       <p>Priestor plný tvorenia, objavovania a vesmírnej zábavy.</p>
-      <a class="button button--light" href="mailto:info@prenosneplanetarium.sk">Napíšte nám <span aria-hidden="true">↗</span></a>
+      
     </div>
   </header>
 
@@ -39,6 +39,6 @@ title: Vesmírny areál
   </section>
 
   <section class="contact-cta contact-cta--pink" aria-labelledby="contact-title">
-    <div class="container contact-cta__inner"><div><p class="eyebrow">Plánujete podujatie?</p><h2 id="contact-title">Vymyslime niečo vesmírne.</h2><p>Napíšte nám o Vašom podujatí a predstavách.</p></div><a class="button button--light" href="mailto:info@prenosneplanetarium.sk">Napíšte nám <span aria-hidden="true">↗</span></a></div>
+    <div class="container contact-cta__inner"><div><p class="eyebrow">Plánujete podujatie?</p><h2 id="contact-title">Vymyslime niečo vesmírne.</h2><p>Napíšte nám o Vašom podujatí a predstavách.</p></div></div>
   </section>
 </main>

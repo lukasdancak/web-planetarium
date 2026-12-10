@@ -37,14 +37,28 @@ title: Ako funguje prenosné planetárium
 
   <section class="detail-section detail-section--white" aria-labelledby="programs-title">
     <div class="container">
-      <div class="section-heading"><div><p class="section-kicker">Ponuka programov</p><h2 id="programs-title">Vyberte si vesmírne dobrodružstvo</h2></div></div>
-      <div class="cards-grid">
-        <article class="image-card"><img src="{{ '/assets/images/programs/program-planets.webp' | relative_url }}" alt="Planéty pre najmenších" /><div class="image-card__copy"><h3>Planéty pre najmenších</h3><p>Prvá cesta vesmírom pre najmenších divákov – Slnko, Mesiac a farebné planéty.</p></div></article>
-        <article class="image-card"><img src="{{ '/assets/images/programs/program-moon.webp' | relative_url }}" alt="Mesačný špeciál" /><div class="image-card__copy"><h3>Prieskum planét a mesačný špeciál</h3><p>Dobrodružná expedícia po Slnečnej sústave, mesačné krátery a zmeny fáz.</p></div></article>
-        <article class="image-card"><img src="{{ '/assets/images/programs/program-stars-blackholes.webp' | relative_url }}" alt="Hviezdy a čierne diery" /><div class="image-card__copy"><h3>Hviezdy a čierne diery</h3><p>Život hviezd, ich vznik, zánik a tajomstvo extrémnej gravitácie čiernych dier.</p></div></article>
-        <article class="image-card"><img src="{{ '/assets/images/programs/program-comets.webp' | relative_url }}" alt="Kométy a meteory" /><div class="image-card__copy"><h3>Kométy, meteory a vesmírne telesá</h3><p>Preskúmajte malé vesmírne objekty, meteoroidy, meteory, meteority a žiarivé chvosty komét.</p></div></article>
-        <article class="image-card"><img src="{{ '/assets/images/programs/program-dinosaurs.webp' | relative_url }}" alt="Dinosaury" /><div class="image-card__copy"><h3>Dinosaury</h3><p>Putovanie do dávnych čias, keď našu planétu obývali praveké veľké aj malé tvory.</p></div></article>
-        <article class="image-card"><img src="{{ '/assets/images/programs/program-universe.webp' | relative_url }}" alt="Vznik a zánik vesmíru" /><div class="image-card__copy"><h3>Vznik a zánik vesmíru</h3><p>Cesta k počiatkom vesmíru, Veľkého tresku, galaxiám, hviezdam a jeho budúcnosti.</p></div></article>
+      <div class="section-heading"><div><p class="section-kicker">Ponuka programov</p><h2 id="programs-title">Vyberte si vesmírne dobrodružstvo</h2><p class="programs-intro">Otvorte si ponuku pre vekovú skupinu, ktorá Vás zaujíma.</p></div></div>
+      <div class="program-groups">
+        {% for group in site.data.programs %}
+        {% assign group_images = site.data.program_images[group.id] %}
+        <details class="program-group">
+          <summary class="program-group__summary">
+            <span class="program-group__heading"><span class="program-group__label">{{ group.label | escape }}</span><span class="program-group__count">{{ group.programs.size }} programov</span></span>
+            <span class="program-group__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="program-group__content">
+            <div class="program-grid">
+              {% for program in group.programs %}
+              {% assign image = group_images[program.title] %}
+              <article class="program-card">
+                {% if image %}<img src="{{ image | relative_url }}" alt="" loading="lazy" width="800" height="449" />{% endif %}
+                <div class="program-card__copy"><h3>{{ program.title | escape }}</h3><p>{{ program.description | escape }}</p></div>
+              </article>
+              {% endfor %}
+            </div>
+          </div>
+        </details>
+        {% endfor %}
       </div>
     </div>
   </section>

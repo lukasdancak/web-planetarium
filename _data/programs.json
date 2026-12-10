@@ -1,0 +1,176 @@
+[
+  {
+    "id": "ms",
+    "label": "Materské školy (MŠ)",
+    "programs": [
+      {
+        "title": "Planéty pre najmenších",
+        "description": "Vydajte sa s deťmi na prvú cestu vesmírom! Spoznajú Slnko, Mesiac a farebné planéty našej Slnečnej sústavy. Zistia, ako jednotlivé planéty vyzerajú, čím sú zaujímavé a prečo je naša Zem taká výnimočná. Program je prispôsobený najmenším divákom a ich prvým objavom vo vesmíre."
+      },
+      {
+        "title": "Príroda a zvieratká pre najmenších",
+        "description": "Nahliadnite s deťmi do čarovného sveta prírody! Stretnú rôzne zvieratká, spoznajú ich životné prostredie a zistia o nich rôzne zaujímavosti. Veselé a farebné dobrodružstvo približuje deťom krásy prírody a rozmanitosť živočíšnej ríše."
+      },
+      {
+        "title": "Dinosaury",
+        "description": "Preneste sa do dávnych čias, keď našu planétu obývali dinosaury! Deti spoznajú rôzne druhy dinosaurov, ich veľkosť, spôsob života a prostredie, v ktorom žili. Zistia, čím sa jednotlivé dinosaury líšili a ako vyzeral svet pred miliónmi rokov."
+      },
+      {
+        "title": "Prieskum planét s mimozemšťanom",
+        "description": "Pridajte sa k malému mimozemšťanovi na dobrodružnej výprave Slnečnou sústavou! Spoločne navštívite rôzne planéty, objavíte ich zvláštnosti a zistíte, aké podmienky na nich panujú. Zábavné putovanie podporuje detskú zvedavosť a predstavivosť."
+      },
+      {
+        "title": "Podmorský svet a kolobeh vody - Rozprávka o kvapkách",
+        "description": "Ponorte sa s deťmi do fascinujúceho podmorského sveta! Navštívia život pod morskou hladinou a stretnú rozmanité morské živočíchy. Zároveň sa v rozprávke o kvapkách zoznámia s kolobehom vody v prírode a zistia, prečo je voda taká dôležitá pre život na Zemi."
+      },
+      {
+        "title": "Kométy a polárne žiary",
+        "description": "Čo sú kométy a odkiaľ sa berú ich žiarivé chvosty? A ako vzniká nádherná polárna žiara? Deti objavia niektoré z najkrajších a najzaujímavejších úkazov na oblohe. Spoznajú vesmírne telesá a farebné svetelné predstavenie, ktoré dokáže príroda vytvoriť na našej oblohe."
+      },
+      {
+        "title": "Mesačný špeciál",
+        "description": "Vydajte sa na dobrodružnú cestu k nášmu najbližšiemu vesmírnemu susedovi – Mesiacu! Deti spoznajú jeho povrch, krátery a fázy, počas ktorých sa nám na oblohe postupne mení jeho vzhľad. Zistia, prečo Mesiac svieti a aké tajomstvá ukrýva."
+      },
+      {
+        "title": "Hviezdy a čierne diery",
+        "description": "Čo sú hviezdy a koľko je hviezd vo vesmíre? Vedeli ste, že aj hviezdy sa rodia, žijú a umierajú? Pozrite sa s nami do sveta hviezd a zoznámte sa aj s tajomnými čiernymi dierami. Vedeli ste, prečo je čierna diera čierna?"
+      },
+      {
+        "title": "Planéty a exoplanéty",
+        "description": "Spoznajte planéty našej Slnečnej sústavy a vydajte sa ešte ďalej – za hranice nášho vesmírneho domova! Deti objavia, že aj okolo iných hviezd obiehajú planéty, ktoré nazývame exoplanéty. Ako môžu vyzerať vzdialené svety a mohli by na niektorom existovať podmienky pre život?"
+      },
+      {
+        "title": "Planéty a ročné obdobia",
+        "description": "Prečo sa strieda jar, leto, jeseň a zima? Deti preskúmajú našu planétu a zistia, ako sa počas roka mení príroda. Spoznajú súvislosť medzi pohybom Zeme okolo Slnka, sklonom zemskej osi a striedaním ročných období."
+      },
+      {
+        "title": "Slnečná sústava s Ďalekohľadom a Vesmírnym Vajcom",
+        "description": "Nazrite do sveta vesmíru a objavte našu Slnečnú sústavu! Deti spoznajú Slnko, planéty a ich vesmírne okolie. Prostredníctvom ďalekohľadu sa pozrú na fascinujúce vesmírne objekty a preskúmajú ich tajomstvá. Sprevádzať vás bude Vesmírne Vajce!"
+      },
+      {
+        "title": "Jarná obloha",
+        "description": "Jar neprichádza len do prírody, ale mení sa aj nočná obloha! Deti objavia, aké hviezdy a súhvezdia môžeme pozorovať počas jarných večerov. Spoznajú krásu hviezdnej oblohy a naučia sa všímať si jej premeny."
+      },
+      {
+        "title": "Letná obloha",
+        "description": "Pozrite sa na oblohu počas teplých letných nocí! Deti objavia žiarivé hviezdy, súhvezdia a ďalšie zaujímavosti letnej oblohy. Dozvedia sa, čo môžeme pozorovať počas jasných letných večerov a prečo je nočná obloha taká fascinujúca."
+      },
+      {
+        "title": "Jesenná obloha",
+        "description": "Aj jesenná obloha ukrýva množstvo zaujímavostí! Deti sa zoznámia s hviezdami a súhvezdiami, ktoré môžeme pozorovať počas jesenných nocí. Spoznajú, ako sa obloha mení spolu s ročnými obdobiami a čo všetko môžeme na nej objaviť."
+      },
+      {
+        "title": "Zimná obloha",
+        "description": "Vydajte sa na zimnú cestu pod hviezdnou oblohou! Deti objavia súhvezdia a hviezdy typické pre zimné večery. Spoznajú krásu nočnej oblohy v období, keď sa dni skracujú a noci predlžujú."
+      },
+      {
+        "title": "Vianočný program",
+        "description": "Zažite čarovnú vianočnú atmosféru pod hviezdnou oblohou! Deti sa vydajú na sviatočné dobrodružstvo plné zimnej nálady, hviezd a vianočných motívov. Program prinesie do materskej školy nevšedný zážitok a príjemné spestrenie predvianočného obdobia."
+      }
+    ]
+  },
+  {
+    "id": "zs1",
+    "label": "Základné školy – 1. stupeň",
+    "programs": [
+      {
+        "title": "Prieskum planét s mimozemšťanom",
+        "description": "Vydajte sa na vesmírnu expedíciu v spoločnosti malého mimozemšťana! Spoločne preskúmame rôzne planéty, objavíme ich zaujímavosti a zistíme, aké podmienky na nich panujú. Čaká nás dobrodružná cesta plná objavov, počas ktorej sa pozrieme aj na to, či by sme niekde vo vesmíre mohli nájsť život."
+      },
+      {
+        "title": "Podmorský svet a kolobeh vody",
+        "description": "Ponorte sa do fascinujúceho sveta oceánov a morí! Preskúmame rozmanité morské ekosystémy, spoznáme zaujímavé živočíchy a rastliny, ktoré obývajú hlbiny oceánov, a nahliadneme do miest, kam sa bežný človek len tak nedostane. Vysvetlíme si, ako vznikajú morské prúdy, aký význam majú oceány pre klímu Zeme a ako voda neustále putuje medzi oceánmi, atmosférou a pevninou."
+      },
+      {
+        "title": "Mesačný špeciál",
+        "description": "Ako vyzerá Mesiac zblízka? Prečo sa nám na oblohe mení jeho tvar a čo ukrýva jeho povrch? Vydáme sa na cestu k nášmu najbližšiemu vesmírnemu susedovi, preskúmame jeho krátery a spoznáme zaujímavosti o jeho pohybe a fázach."
+      },
+      {
+        "title": "Dobrodružstvo na Marse",
+        "description": "Pripravte sa na výpravu na červenú planétu! Preskúmame povrch Marsu, jeho zvláštnu krajinu a podmienky, ktoré na ňom panujú. Spoznáme vesmírne sondy a robotické vozidlá, ktoré Mars skúmajú, a zamyslíme sa nad tým, či by sa jedného dňa mohli ľudia vydať na túto vzdialenú planétu."
+      },
+      {
+        "title": "Farby dúhy a svetlo",
+        "description": "Prečo má dúha toľko farieb a ako vlastne vzniká? Objavíme tajomstvá svetla, farieb a ich vzájomného pôsobenia. Žiaci sa hravou formou zoznámia s tým, ako sa slnečné svetlo rozkladá na jednotlivé farby a aké zaujímavé svetelné úkazy môžeme pozorovať v prírode."
+      },
+      {
+        "title": "Planéty a exoplanéty",
+        "description": "Spoznáme planéty našej Slnečnej sústavy a vydáme sa ešte ďalej – za hranice nášho vesmírneho domova. Objavíme exoplanéty, teda planéty obiehajúce okolo iných hviezd, a preskúmame, aké rozmanité môžu byť vzdialené svety. Mohol by sa na niektorej z nich nachádzať život?"
+      },
+      {
+        "title": "Planéty a ročné obdobia",
+        "description": "Prečo sa počas roka mení počasie a striedajú sa ročné obdobia? Preskúmame pohyb Zeme okolo Slnka a vysvetlíme si, ako súvisí so striedaním jari, leta, jesene a zimy. Žiaci spoznajú našu planétu z vesmírnej perspektívy a lepšie pochopia, prečo sa počas roka mení príroda."
+      },
+      {
+        "title": "Jarná obloha",
+        "description": "Čo môžeme pozorovať na nočnej oblohe počas jari? Spoznáme zaujímavé hviezdy a súhvezdia, ktoré sa objavujú na jar, a vydáme sa na putovanie medzi hviezdami. Objavíme krásu jarnej oblohy a naučíme sa, že aj hviezdna obloha sa počas roka mení."
+      },
+      {
+        "title": "Letná obloha",
+        "description": "Počas teplých letných nocí sa na oblohe ukrýva množstvo zaujímavostí. Preskúmame hviezdy a súhvezdia typické pre letné obdobie a objavíme krásu nočnej oblohy. Dozvieme sa, čo všetko môžeme pozorovať počas jasných letných večerov."
+      },
+      {
+        "title": "Jesenná obloha",
+        "description": "Aj jesenná obloha má svoje čaro! Pozrieme sa na hviezdy a súhvezdia, ktoré môžeme pozorovať počas jesenných nocí. Zistíme, ako sa mení nočná obloha a ktoré vesmírne objekty môžeme na nej objavovať v tomto ročnom období."
+      },
+      {
+        "title": "Zimná obloha",
+        "description": "Vydáme sa na zimnú cestu pod hviezdnou oblohou. Spoznáme výrazné hviezdy a súhvezdia zimných nocí a objavíme, čo všetko sa dá pozorovať na oblohe počas najchladnejšieho obdobia roka."
+      },
+      {
+        "title": "Vianočný program",
+        "description": "Vychutnajte si čarovnú vianočnú atmosféru pod hviezdnou oblohou! Čaká nás sviatočne ladené vesmírne dobrodružstvo plné zimnej atmosféry a vianočných motívov. Ideálne spestrenie predvianočného obdobia v škole."
+      },
+      {
+        "title": "Dinosaury",
+        "description": "Vrátime sa milióny rokov do minulosti, keď našu planétu obývali dinosaury! Spoznáme rôzne druhy pravekých obrov, ich spôsob života, potravu a prostredie, v ktorom žili. Zistíme, ako vyzerala Zem v období dinosaurov a čo spôsobilo ich vyhynutie."
+      }
+    ]
+  },
+  {
+    "id": "zs2",
+    "label": "Základné školy – 2. stupeň",
+    "programs": [
+      {
+        "title": "Slnko a hviezdy",
+        "description": "Spoznáme Slnko – hviezdu, ktorá je najbližšie k Zemi a bez ktorej by na našej planéte neexistoval život v podobe, ako ho poznáme. Dozvieme sa, prečo svieti a hreje, ako vzniká deň a noc a aký význam má pre našu planétu. Nahliadneme aj do sveta vzdialených hviezd, zistíme, prečo majú rôzne farby a veľkosti a ako vytvárajú nádhernú nočnú oblohu."
+      },
+      {
+        "title": "Hviezdy a čierne diery",
+        "description": "Vydáme sa do hlbokého vesmíru a preskúmame život hviezd aj najtajomnejšie objekty vo vesmíre – čierne diery. Dozvieme sa, ako hviezdy vznikajú a zanikajú, čo sa deje na konci ich života a prečo majú čierne diery takú obrovskú gravitačnú silu."
+      },
+      {
+        "title": "Čierne diery a polárne žiary",
+        "description": "Čierne diery a polárne žiary. Dva fascinujúce vesmírne javy. Preskúmame tajomstvo čiernych dier a ich extrémnej gravitácie a následne sa pozrieme na vznik polárnych žiar. Zistíme, ako slnečný vietor a magnetické pole Zeme vytvárajú nádherné svetelné predstavenie na oblohe."
+      },
+      {
+        "title": "Svetlo a tma",
+        "description": "Čo je svetlo a odkiaľ sa berie? Spoznáme prirodzené aj umelé zdroje svetla, vysvetlíme si, ako svetlo vzniká a prečo ho vnímame rôznymi spôsobmi. Dozvieme sa, čo je tieň, ako vzniká a prečo je vesmír plný svetla aj tmavých oblastí. Pozrieme sa na základné rozdiely medzi svetlom a tmou a ich význam v našom každodennom živote."
+      },
+      {
+        "title": "Kométy a meteory",
+        "description": "Vesmír nie je tvorený iba planétami a hviezdami. Spoznáme kométy, meteory a ďalšie malé vesmírne telesá. Dozvieme sa, z čoho sa kométy skladajú, prečo za sebou zanechávajú žiarivé chvosty a aký je rozdiel medzi meteoroidom, meteorom a meteoritom."
+      },
+      {
+        "title": "Dinosaury",
+        "description": "Preskúmame svet, ktorý existoval dávno pred človekom. Spoznáme rôzne skupiny dinosaurov, ich prispôsobenie životnému prostrediu a podmienky, v ktorých žili. Pozrieme sa aj na veľké zmeny v dejinách Zeme a na príčiny, ktoré viedli k vyhynutiu dinosaurov."
+      },
+      {
+        "title": "Vznik a zánik vesmíru",
+        "description": "Ako vznikol vesmír a čo sa s ním deje dnes? Vydáme sa na cestu k jeho počiatkom a zoznámime sa s teóriou Veľkého tresku. Preskúmame rozpínanie vesmíru, vznik galaxií a hviezd a zamyslíme sa nad tým, aká môže byť jeho budúcnosť."
+      },
+      {
+        "title": "Výskum vesmíru",
+        "description": "Ako ľudstvo postupne odhaľuje tajomstvá vesmíru? Spoznáme významné míľniky vesmírneho výskumu, rakety, družice, vesmírne sondy a astronautov. Nahliadneme do histórie dobývania vesmíru a preskúmame, aké technológie nám umožňujú skúmať vzdialené planéty a objekty."
+      },
+      {
+        "title": "Ponor pod morskú hladinu a kolobeh vody",
+        "description": "Preskúmame fascinujúci svet pod morskou hladinou a spoznáme život v oceánoch. Zameriame sa na rozmanitosť morských ekosystémov, ich obyvateľov a význam oceánov pre našu planétu. Vysvetlíme si aj kolobeh vody v prírode a jeho dôležitosť pre život na Zemi."
+      },
+      {
+        "title": "Ochrana životného prostredia",
+        "description": "Naša planéta je jedinečná a jej budúcnosť závisí aj od nás. Pozrieme sa na Zem z vesmírnej perspektívy a zamyslíme sa nad tým, aké zmeny v životnom prostredí spôsobuje ľudská činnosť. Spoznáme význam ochrany prírody, biodiverzity a zodpovedného prístupu k zdrojom našej planéty."
+      }
+    ]
+  }
+]

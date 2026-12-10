@@ -20,8 +20,8 @@ title: Vesmírny areál
       <div class="section-heading"><div><p class="section-kicker">Čo Vesmírny areál zahŕňa</p><h2 id="activities-title">Aktivity pre každé podujatie</h2></div><span class="section-heading__star section-heading__star--pink" aria-hidden="true">✳</span></div>
       <div class="cards-grid cards-grid--activities">
         <article class="image-card"><img src="{{ '/assets/images/areal/areal-workshop.webp' | relative_url }}" alt="Deti tvoria vesmírne obrázky na tvorivej dielni" /><div class="image-card__copy"><h3>Vesmírne tvorivé dielne</h3><p>Výroba vlastných planét, súhvezdí, hmlovín, nažehlovacích korálkov a kreatívnych vesmírnych motívov.</p></div></article>
-        <article class="image-card"><img src="{{ '/assets/images/areal/areal-facepainting.webp' | relative_url }}" alt="Vesmírne maľovanie na tvár" /><div class="image-card__copy"><h3>Maľovanie na tvár</h3><p>Farebná premena pomocou profesionálnych farieb na vodnej báze určených na maľovanie na tvár.</p></div></article>
-        <article class="image-card"><img src="{{ '/assets/images/areal/areal-festival.webp' | relative_url }}" alt="Vesmírny areál na vonkajšom podujatí" /><div class="image-card__copy"><h3>Animačný a tvorivý program</h3><p>Zábavné vesmírne témy, maľovanie, skladanie a tvorivé aktivity prispôsobené charakteru podujatia.</p></div></article>
+        <article class="image-card"><img src="{{ '/assets/images/areal/areal-facepainting.webp' | relative_url }}" alt="Dievča s vesmírnou maľbou na tvári" /><div class="image-card__copy"><h3>Vesmírne maľovanie na tvár</h3><p>Farebná premena pomocou profesionálnych farieb na vodnej báze určených na maľovanie na tvár.</p></div></article>
+        <article class="image-card"><img src="{{ '/assets/images/areal/areal-bouncy-castle.webp' | relative_url }}" alt="Deti sa hrajú vo vesmírnom skákacom hrade" /><div class="image-card__copy"><h3>Skákací hrad</h3><p>Priestor na skákanie a zábavu pre deti na vašom podujatí.</p></div></article>
       </div>
     </div>
   </section>

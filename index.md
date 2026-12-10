@@ -8,8 +8,9 @@ title: Prenosné planetárium | Vesmír prichádza k Vám
   <section class="landing-hero" aria-labelledby="page-title">
     <div class="landing-hero__inner">
       <header class="landing-header">
-        <a href="{{ '/' | relative_url }}" aria-label="Prenosné planetárium – úvod">
+        <a class="landing-header__home" href="{{ '/' | relative_url }}" aria-label="Prenosné planetárium – úvod">
           <img class="landing-header__logo" src="{{ '/assets/images/logo.webp' | relative_url }}" alt="" />
+          <span>Prenosné<br />planetárium</span>
         </a>
         <div class="landing-header__phones">
           <a href="tel:+421949759508">0949 759 508</a>

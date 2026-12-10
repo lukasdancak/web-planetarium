@@ -11,7 +11,6 @@ title: Ako funguje prenosné planetárium
       <p class="eyebrow">Prenosné planetárium <span aria-hidden="true">✦</span></p>
       <h1>Ako funguje <em>prenosné planetárium?</em></h1>
       <p>Vesmírny zážitok pod kupolou, ktorú prinesieme priamo k Vám.</p>
-      <a class="button button--light" href="mailto:info@prenosneplanetarium.sk">Napíšte nám <span aria-hidden="true">↗</span></a>
     </div>
   </header>
 
@@ -58,6 +57,6 @@ title: Ako funguje prenosné planetárium
   </section>
 
   <section class="contact-cta" aria-labelledby="contact-title">
-    <div class="container contact-cta__inner"><div><p class="eyebrow">Vesmír prichádza k Vám</p><h2 id="contact-title">Prinesieme hviezdy aj k Vám?</h2><p>Napíšte nám a porozprávame sa o Vašich predstavách.</p></div><a class="button button--light" href="mailto:info@prenosneplanetarium.sk">Napíšte nám <span aria-hidden="true">↗</span></a></div>
+    <div class="container contact-cta__inner"><div><p class="eyebrow">Vesmír prichádza k Vám</p><h2 id="contact-title">Prinesieme hviezdy aj k Vám?</h2><p>Napíšte nám a porozprávame sa o Vašich predstavách.</p></div></div>
   </section>
 </main>

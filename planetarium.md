@@ -10,8 +10,7 @@ title: Ako funguje prenosné planetárium
     <div class="container detail-hero__inner">
       <p class="eyebrow">Prenosné planetárium <span aria-hidden="true">✦</span></p>
       <h1>Ako funguje <em>prenosné planetárium?</em></h1>
-      <p>Vesmírny zážitok pod kupolou, ktorú prinesieme priamo k vám.</p>
-      <a class="button button--light" href="mailto:info@prenosneplanetarium.sk">Napíšte nám <span aria-hidden="true">↗</span></a>
+      <p>Vesmírny zážitok pod kupolou, ktorú prinesieme priamo k Vám.</p>
     </div>
   </header>
 
@@ -28,7 +27,7 @@ title: Ako funguje prenosné planetárium
     <div class="container">
       <div class="section-heading"><div><p class="section-kicker">Takto to funguje</p><h2 id="how-title">Od príchodu až po hviezdy</h2></div><span class="section-heading__star" aria-hidden="true">✳</span></div>
       <div class="steps-grid">
-        <article class="step"><span class="step__number">01</span><h3>Privážame ho k vám</h3><p>Celé planetárium privezieme a pripravíme priamo na mieste. Inštalácia trvá približne 30 minút.</p></article>
+        <article class="step"><span class="step__number">01</span><h3>Privážame ho k Vám</h3><p>Celé planetárium privezieme a pripravíme priamo na mieste. Inštalácia trvá približne 30 minút.</p></article>
         <article class="step"><span class="step__number">02</span><h3>Pripravíme vesmírnu kupolu</h3><p>Kupola má rozmery približne 5 × 5 metrov a výšku 2,8 metra.</p></article>
         <article class="step"><span class="step__number">03</span><h3>Premietame po skupinkách</h3><p>Jedno premietanie je vhodné približne pre 25–30 detí. Jeden program trvá približne 30 minút.</p></article>
         <article class="step"><span class="step__number">04</span><h3>Program vedie lektor</h3><p>Deti uvedie do témy a počas zážitku môže program dopĺňať podľa veku, záujmu a atmosféry.</p></article>
@@ -58,6 +57,6 @@ title: Ako funguje prenosné planetárium
   </section>
 
   <section class="contact-cta" aria-labelledby="contact-title">
-    <div class="container contact-cta__inner"><div><p class="eyebrow">Vesmír prichádza k vám</p><h2 id="contact-title">Prinesieme hviezdy aj k vám?</h2><p>Napíšte nám a porozprávame sa o vašich predstavách.</p></div><a class="button button--light" href="mailto:info@prenosneplanetarium.sk">Napíšte nám <span aria-hidden="true">↗</span></a></div>
+    <div class="container contact-cta__inner"><div><p class="eyebrow">Vesmír prichádza k Vám</p><h2 id="contact-title">Prinesieme hviezdy aj k Vám?</h2><p>Napíšte nám a porozprávame sa o Vašich predstavách.</p></div></div>
   </section>
 </main>

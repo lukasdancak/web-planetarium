@@ -20,7 +20,7 @@ title: Prenosné planetárium | Vesmír prichádza k vám
       <div class="landing-hero__copy">
         <p class="eyebrow">Vesmír prichádza k vám <span aria-hidden="true">✦</span></p>
         <h1 id="page-title">Vesmírny zážitok pre malých aj veľkých <em>objaviteľov</em></h1>
-        <p class="landing-hero__intro">Vyberte si, ako spolu objavíme vesmír.</p>
+        <p class="landing-hero__intro">Vesmírne aktivity pre školy, škôlky, mestá, obce, firmy, tábory…</p>
       </div>
 
       <nav class="choices" aria-label="Vyberte si zážitok">

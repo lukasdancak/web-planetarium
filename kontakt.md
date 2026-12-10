@@ -35,9 +35,7 @@ description: Ozvite sa nám a spoločne pripravíme vesmírny program pre vašu 
           <span class="contact-card__label">Telefón</span>
           <h3>Zavolajte nám</h3>
           <div class="contact-phone-list">
-            <a href="tel:+421907297024">0907 297 024</a>
             <a href="tel:+421949759508">0949 759 508</a>
-            <a href="tel:+421940365326">0940 365 326</a>
           </div>
         </article>
       </div>

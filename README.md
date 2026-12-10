@@ -19,6 +19,8 @@ Open <http://127.0.0.1:4000>.
 
 ## GitHub Pages
 
+[Open the live site](https://lukasdancak.github.io/web-planetarium/).
+
 Push to `main` to trigger `.github/workflows/pages.yml`. GitHub Actions builds the Jekyll source and deploys the generated site to GitHub Pages.
 
 The `client/` folder contains private source material and is Git-ignored and excluded from the generated site. Only optimized images used by the pages are in `assets/images/`.

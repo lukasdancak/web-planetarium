@@ -12,9 +12,7 @@ title: Prenosné planetárium | Vesmír prichádza k vám
           <img class="landing-header__logo" src="{{ '/assets/images/logo.webp' | relative_url }}" alt="" />
         </a>
         <div class="landing-header__phones">
-          <a href="tel:+421907297024">0907 297 024</a>
           <a href="tel:+421949759508">0949 759 508</a>
-          <a href="tel:+421940365326">0940 365 326</a>
         </div>
         <a class="landing-header__email" href="mailto:info@prenosneplanetarium.sk">info@prenosneplanetarium.sk</a>
       </header>

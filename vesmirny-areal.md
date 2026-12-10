@@ -21,17 +21,17 @@ title: Vesmírny areál
       <div class="cards-grid cards-grid--activities">
         <article class="image-card"><img src="{{ '/assets/images/areal/areal-workshop.webp' | relative_url }}" alt="Deti tvoria vesmírne obrázky na tvorivej dielni" /><div class="image-card__copy"><h3>Vesmírne tvorivé dielne</h3><p>Výroba vlastných planét, súhvezdí, hmlovín, nažehlovacích korálkov a kreatívnych vesmírnych motívov.</p></div></article>
         <article class="image-card"><img src="{{ '/assets/images/areal/areal-facepainting.webp' | relative_url }}" alt="Dievča s vesmírnou maľbou na tvári" /><div class="image-card__copy"><h3>Vesmírne maľovanie na tvár</h3><p>Farebná premena pomocou profesionálnych farieb na vodnej báze určených na maľovanie na tvár.</p></div></article>
-        <article class="image-card"><img src="{{ '/assets/images/areal/areal-bouncy-castle.webp' | relative_url }}" alt="Deti sa hrajú vo vesmírnom skákacom hrade" /><div class="image-card__copy"><h3>Skákací hrad</h3><p>Priestor na skákanie a zábavu pre deti na vašom podujatí.</p></div></article>
+        <article class="image-card"><img src="{{ '/assets/images/areal/areal-bouncy-castle.webp' | relative_url }}" alt="Deti sa hrajú vo vesmírnom skákacom hrade" /><div class="image-card__copy"><h3>Skákací hrad</h3><p>Priestor na skákanie a zábavu pre deti na Vašom podujatí.</p></div></article>
       </div>
     </div>
   </section>
 
   <section class="detail-section detail-section--cream" aria-labelledby="how-title">
     <div class="container">
-      <div class="section-heading"><div><p class="section-kicker">Ako to funguje</p><h2 id="how-title">Spoločne vytvoríme váš vesmír</h2></div></div>
+      <div class="section-heading"><div><p class="section-kicker">Ako to funguje</p><h2 id="how-title">Spoločne vytvoríme Váš vesmír</h2></div></div>
       <div class="steps-grid steps-grid--pink">
         <article class="step"><h3>Poviete nám svoje predstavy</h3><p>Poviete nám charakter podujatia, vek detí, počet účastníkov a priestor, ktorý máme k dispozícii.</p></article>
-        <article class="step"><h3>Navrhneme program</h3><p>Všetky atrakcie alebo ich kombináciu pripravíme tak, aby najlepšie pasovali na vaše podujatie.</p></article>
+        <article class="step"><h3>Navrhneme program</h3><p>Všetky atrakcie alebo ich kombináciu pripravíme tak, aby najlepšie pasovali na Vaše podujatie.</p></article>
         <article class="step"><h3>Pripravíme aktivity</h3><p>Zabezpečíme potrebné vybavenie a tvorivý priestor priamo na mieste konania.</p></article>
         <article class="step"><h3>Postaráme sa o realizáciu</h3><p>Malí aj väčší návštevníci dostanú pestrý priestor plný tvorenia, objavovania a zábavy.</p></article>
       </div>
@@ -39,6 +39,6 @@ title: Vesmírny areál
   </section>
 
   <section class="contact-cta contact-cta--pink" aria-labelledby="contact-title">
-    <div class="container contact-cta__inner"><div><p class="eyebrow">Plánujete podujatie?</p><h2 id="contact-title">Vymyslime niečo vesmírne.</h2><p>Napíšte nám o vašom podujatí a predstavách.</p></div><a class="button button--light" href="mailto:info@prenosneplanetarium.sk">Napíšte nám <span aria-hidden="true">↗</span></a></div>
+    <div class="container contact-cta__inner"><div><p class="eyebrow">Plánujete podujatie?</p><h2 id="contact-title">Vymyslime niečo vesmírne.</h2><p>Napíšte nám o Vašom podujatí a predstavách.</p></div><a class="button button--light" href="mailto:info@prenosneplanetarium.sk">Napíšte nám <span aria-hidden="true">↗</span></a></div>
   </section>
 </main>

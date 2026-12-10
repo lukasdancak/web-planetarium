@@ -11,7 +11,6 @@ title: Ako funguje prenosné planetárium
       <p class="eyebrow">Prenosné planetárium <span aria-hidden="true">✦</span></p>
       <h1>Ako funguje <em>prenosné planetárium?</em></h1>
       <p>Vesmírny zážitok pod kupolou, ktorú prinesieme priamo k Vám.</p>
-      
     </div>
   </header>
 

@@ -12,7 +12,6 @@ description: Ozvite sa nám a spoločne pripravíme vesmírny program pre Vašu 
       <p class="eyebrow">Sme tu pre Vás <span aria-hidden="true">✦</span></p>
       <h1>Poďme spolu <em>objaviť vesmír.</em></h1>
       <p>Napíšte nám, čo plánujete. Radi s Vami preberieme prenosné planetárium aj Vesmírny areál.</p>
-      
     </div>
   </header>
 
@@ -69,7 +68,6 @@ description: Ozvite sa nám a spoločne pripravíme vesmírny program pre Vašu 
         <h2 id="contact-next-title">Vesmír sa začína jednou správou.</h2>
         <p>Ozvite sa nám a pripravme spolu zážitok, na ktorý sa nezabúda.</p>
       </div>
-      
     </div>
   </section>
 </main>

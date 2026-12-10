@@ -11,7 +11,6 @@ title: Vesmírny areál
       <p class="eyebrow">Vesmírny areál <span aria-hidden="true">✦</span></p>
       <h1>Vesmírny areál <em>na Vašom podujatí</em></h1>
       <p>Priestor plný tvorenia, objavovania a vesmírnej zábavy.</p>
-      
     </div>
   </header>
 

@@ -9,7 +9,7 @@ title: Vesmírny areál
   <header class="detail-hero detail-hero--areal">
     <div class="container detail-hero__inner">
       <p class="eyebrow">Vesmírny areál <span aria-hidden="true">✦</span></p>
-      <h1>Vesmírny areál <em>na vašom podujatí</em></h1>
+      <h1>Vesmírny areál <em>na Vašom podujatí</em></h1>
       <p>Priestor plný tvorenia, objavovania a vesmírnej zábavy.</p>
       <a class="button button--light" href="mailto:info@prenosneplanetarium.sk">Napíšte nám <span aria-hidden="true">↗</span></a>
     </div>

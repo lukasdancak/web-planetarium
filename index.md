@@ -33,7 +33,7 @@ title: Prenosné planetárium | Vesmír prichádza k vám
         <a class="choice choice--pink" href="{{ '/vesmirny-areal/' | relative_url }}">
           <span class="choice__number">02 / OBJAVUJEME SPOLU</span>
           <span class="choice__title">Vesmírny areál</span>
-          <span class="choice__description">Tvorivé aktivity pre vaše podujatie.</span>
+          <span class="choice__description">Tvorivé aktivity pre Vaše podujatie.</span>
           <span class="choice__arrow" aria-hidden="true">↗</span>
         </a>
       </nav>

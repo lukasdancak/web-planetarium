@@ -41,7 +41,7 @@ title: Ako funguje prenosné planetárium
       <div class="program-groups">
         {% for group in site.data.programs %}
         {% assign group_images = site.data.program_images[group.id] %}
-        <details class="program-group">
+        <details class="program-group" name="program-groups">
           <summary class="program-group__summary">
             <span class="program-group__heading"><span class="program-group__label">{{ group.label | escape }}</span><span class="program-group__count">{{ group.programs.size }} programov</span></span>
             <span class="program-group__toggle" aria-hidden="true"></span>

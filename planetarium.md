@@ -74,3 +74,4 @@ title: Ako funguje prenosné planetárium
     <div class="container contact-cta__inner"><div><p class="eyebrow">Vesmír prichádza k Vám</p><h2 id="contact-title">Prinesieme hviezdy aj k Vám?</h2><p>Napíšte nám a porozprávame sa o Vašich predstavách.</p></div></div>
   </section>
 </main>
+<script src="{{ '/js/program-groups.js' | relative_url }}" defer></script>

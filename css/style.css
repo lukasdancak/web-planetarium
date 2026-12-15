@@ -43,7 +43,7 @@ p { line-height: 1.65; }
 .sample-note { font-size: .8rem; opacity: .8; }
 
 /* Landing: an invitation and two equally weighted ways to explore. */
-.landing-hero { position: relative; isolation: isolate; color: var(--white); background: var(--navy) url('../assets/images/landing-hero.webp') center / cover no-repeat; }
+.landing-hero { position: relative; isolation: isolate; color: var(--white); background: var(--navy) url('../assets/images/client-provided/uvod-new-12-26.jfif') center / cover no-repeat; }
 .landing-hero::before { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, rgba(7, 29, 45, .93) 0%, rgba(7, 29, 45, .72) 48%, rgba(7, 29, 45, .42) 100%), linear-gradient(0deg, rgba(7, 29, 45, .5), transparent 60%); }
 .landing-hero__inner { width: min(1200px, calc(100% - 64px)); min-height: 100svh; margin-inline: auto; padding: 2rem 0 4rem; display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, .7fr); grid-template-rows: auto 1fr; align-items: center; gap: 3rem 5rem; }
 .landing-header { grid-column: 1 / -1; display: grid; grid-template-columns: auto auto auto; justify-content: space-between; align-items: center; gap: 1rem; }

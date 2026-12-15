@@ -8,7 +8,7 @@ title: Vesmírny areál
 <main class="detail-page">
   <header class="detail-hero detail-hero--areal">
     <div class="container detail-hero__inner">
-      <p class="eyebrow">Vesmírny areál <span aria-hidden="true">✦</span></p>
+      <p class="eyebrow">PRE DETSKÉ OSLAVY A PODUJATIA <span aria-hidden="true">✦</span></p>
       <h1>Vesmírny areál <em>na Vašom podujatí</em></h1>
       <p>Priestor plný tvorenia, objavovania a vesmírnej zábavy.</p>
     </div>

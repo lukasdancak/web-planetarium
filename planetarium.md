@@ -8,7 +8,7 @@ title: Ako funguje prenosné planetárium
 <main class="detail-page">
   <header class="detail-hero detail-hero--planetarium">
     <div class="container detail-hero__inner">
-      <p class="eyebrow">Prenosné planetárium <span aria-hidden="true">✦</span></p>
+      <p class="eyebrow">PRE ŠKOLY AJ PODUJATIA <span aria-hidden="true">✦</span></p>
       <h1>Ako funguje <em>prenosné planetárium?</em></h1>
       <p>Vesmírny zážitok pod kupolou, ktorú prinesieme priamo k Vám.</p>
     </div>

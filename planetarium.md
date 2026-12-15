@@ -66,7 +66,7 @@ title: Ako funguje prenosné planetárium
   <section class="detail-section detail-section--mint" aria-labelledby="practical-title">
     <div class="container practical">
       <div class="practical__copy"><p class="section-kicker">Praktické informácie</p><h2 id="practical-title">Čo potrebujete zabezpečiť?</h2><p>Stačí vhodná trieda, telocvičňa alebo iný priestor a prístup k elektrickej zásuvke. O dopravu, techniku, inštaláciu aj samotné premietanie sa postaráme my.</p><p>Planetárium radi prinesieme aj menším skupinám. Cenové podmienky pripravujeme individuálne podľa počtu detí a miesta konania.</p></div>
-      <div class="practical__image"><img src="{{ '/assets/images/hero.webp' | relative_url }}" alt="Prenosné planetárium na detskom podujatí" /></div>
+      <div class="practical__image"><img src="{{ '/assets/images/client-provided/planetarium-15-26.webp' | relative_url }}" alt="Prenosné planetárium na detskom podujatí" /></div>
     </div>
   </section>
 

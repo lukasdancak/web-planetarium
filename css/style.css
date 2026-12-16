@@ -191,6 +191,8 @@ p { line-height: 1.65; }
 .footer__contact a { width: fit-content; max-width: 100%; overflow-wrap: anywhere; font-weight: 700; text-decoration: none; }
 .footer__contact a:hover { text-decoration: underline; text-underline-offset: .3em; }
 .footer__copy { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; margin: 0; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,.15); color: #bdcbd0; font-size: .8rem; }
+.footer__copy a { color: #a6f1ec; font-weight: 700; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .25em; }
+.footer__copy a:hover { color: var(--white); }
 
 @media (max-width: 900px) {
   .landing-hero__inner { width: min(720px, calc(100% - 48px)); grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr auto; gap: 1rem; padding-bottom: 3rem; }

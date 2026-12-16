@@ -1,26 +1,16 @@
 # Prenosné planetárium
 
-Static Jekyll site for the Prenosné planetárium website. The shared footer for service pages is in `_includes/footer.html`.
+This repository contains the website for my friend's business. It is built as a static site using **Jekyll**, with the pages written in plain HTML, CSS and JavaScript. I use it as a playground for agentic development. The repository is intentionally public.
 
-## Homepage specification
+The page is available at [www.prenosneplanetarium.sk](https://www.prenosneplanetarium.sk).
 
-The homepage is a single hero section with a logo link to the homepage, phone and email contacts in the header, and exactly two experience links: one to Prenosné planetárium and one to Vesmírny areál. It has no menu, additional sections or footer; subpages retain their menu. The hero should fit within the viewport without scrolling on common screen sizes and orientations; compact layouts may hide supplementary copy, but the logo, headline and both links must remain visible and legible. Allow scrolling rather than clipping content at extreme sizes or when text is enlarged.
+## How this was built
 
-## Run locally
+The site is developed with the help of an AI coding agent, **OpenCode**. The agent plans the work, edits the files, runs the build and tests, and helps review the result; every change is still checked and approved before it lands.
 
-Requires Ruby and Bundler:
+Models used with OpenCode:
 
-```sh
-bundle install
-bundle exec jekyll serve
-```
+- **GitHub Copilot Pro subscription models** — paid frontier models available through my GitHub Copilot Pro subscription, used for most of the development work.
+- **Free OpenCode models** — no-cost models available through OpenCode, used as an alternative and for experimentation.
 
-Open <http://127.0.0.1:4000>.
-
-## GitHub Pages
-
-[Open the live site](https://lukasdancak.github.io/web-planetarium/).
-
-Push to `main` to trigger `.github/workflows/pages.yml`. GitHub Actions builds the Jekyll source and deploys the generated site to GitHub Pages.
-
-The `client/` folder contains private source material and is Git-ignored and excluded from the generated site. Only optimized images used by the pages are in `assets/images/`.
+This setup is also an experiment in agentic development: building and maintaining a real, production website with an AI agent in the loop.
